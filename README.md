@@ -6,7 +6,7 @@ Open data for **347 Xiaomi, Redmi and POCO phones and tablets**, kept by [OTAFin
 - **558 model numbers** with the device name and the market they were made for (Global, China, India …)
 - **Security update end dates** and Xiaomi's "no longer updated" list, per name and region
 
-CSV and JSON, no API key, free to use **with credit** (see [License](#license-and-credit)).
+CSV and JSON, no API key, free to use **with credit** (see [License](#license-and-credit)). Last update: 2026-12-25.
 
 | File | Content |
 |---|---|
