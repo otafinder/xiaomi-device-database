@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data, please credit OTAFinder with a link to https://otafinder.com/"
+title: "Xiaomi device database: codenames, model numbers and end-of-support dates"
+type: dataset
+authors:
+  - name: "OTAFinder"
+    website: "https://otafinder.com/"
+url: "https://otafinder.com/"
+repository-code: "https://github.com/otafinder/xiaomi-device-database"
+license: CC-BY-4.0
+date-released: "2026-12-25"

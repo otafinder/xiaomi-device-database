@@ -1,0 +1,3915 @@
+{
+ "source": "OTAFinder",
+ "source_url": "https://otafinder.com/",
+ "license": "CC BY 4.0",
+ "updated": "2026-12-25",
+ "support_dates_checked": "2026-12-23",
+ "models": [
+  {
+   "model": "2013022",
+   "name": "Redmi 1 TD",
+   "codename": "hm2013022",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-1-td-hm2013022/"
+  },
+  {
+   "model": "2013023",
+   "name": "Redmi 1",
+   "codename": "hm2013023",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-1-w-hm2013023/"
+  },
+  {
+   "model": "2014011",
+   "name": "Redmi 1S TD 3G",
+   "codename": "hm2014011",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-1s-td-3g-hm2014011/"
+  },
+  {
+   "model": "2014501",
+   "name": "Redmi 1S TD 4G",
+   "codename": "hm2014501",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-1s-td-4g-hm2014501/"
+  },
+  {
+   "model": "2014502",
+   "name": "Redmi 2A",
+   "codename": "lte26007",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-2a-lte26007/"
+  },
+  {
+   "model": "2014811",
+   "name": "Redmi 2 LTE",
+   "codename": "hm2014811",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-2-lte-hm2014811/"
+  },
+  {
+   "model": "2014813",
+   "name": "Redmi 2 LTE",
+   "codename": "hm2014813",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-2-lte-hm2014813/"
+  },
+  {
+   "model": "21051182C",
+   "name": "Xiaomi Pad 5",
+   "codename": "nabu",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-5-nabu/"
+  },
+  {
+   "model": "21051182G",
+   "name": "Xiaomi Pad 5",
+   "codename": "nabu",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-pad-5-nabu/"
+  },
+  {
+   "model": "21061110AG",
+   "name": "Redmi Note 10 Pro",
+   "codename": "chopin",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-x3-gt-chopin/"
+  },
+  {
+   "model": "21061119AG",
+   "name": "Redmi 10 2022",
+   "codename": "selene",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-10-redmi-10-2022-selene/"
+  },
+  {
+   "model": "21061119AL",
+   "name": "Redmi 10 2022",
+   "codename": "selene",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-10-redmi-10-2022-selene/"
+  },
+  {
+   "model": "21061119BI",
+   "name": "Redmi 10 Prime",
+   "codename": "selene",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-10-redmi-10-2022-selene/"
+  },
+  {
+   "model": "21061119DG",
+   "name": "Redmi 10 / Redmi 10 2022",
+   "codename": "selene",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-10-redmi-10-2022-selene/"
+  },
+  {
+   "model": "2106118C",
+   "name": "Xiaomi MIX 4",
+   "codename": "odin",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mix-4-odin/"
+  },
+  {
+   "model": "2107113SG",
+   "name": "Xiaomi 11T Pro",
+   "codename": "vili",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-11t-pro-vili/"
+  },
+  {
+   "model": "2107113SI",
+   "name": "Xiaomi 11T Pro",
+   "codename": "vili",
+   "market": "India",
+   "url": "https://otafinder.com/devices/xiaomi-11t-pro-vili/"
+  },
+  {
+   "model": "2107113SR",
+   "name": "Xiaomi 11T Pro",
+   "codename": "vili",
+   "market": "Japan",
+   "url": "https://otafinder.com/devices/xiaomi-11t-pro-vili/"
+  },
+  {
+   "model": "2107119DC",
+   "name": "Mi 11 LE",
+   "codename": "lisa",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-11-lite-5g-ne-lisa/"
+  },
+  {
+   "model": "21081111RG",
+   "name": "Xiaomi 11T",
+   "codename": "agate",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-11t-agate/"
+  },
+  {
+   "model": "21091116AC",
+   "name": "Redmi Note 11 5G",
+   "codename": "evergo",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-11-5g-evergo/"
+  },
+  {
+   "model": "21091116AG",
+   "name": "POCO M4 Pro 5G",
+   "codename": "evergreen",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-m4-pro-5g-evergreen/"
+  },
+  {
+   "model": "21091116AI",
+   "name": "Redmi Note 11T 5G",
+   "codename": "evergo",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-11-5g-evergo/"
+  },
+  {
+   "model": "21091116C",
+   "name": "Redmi Note 11 Pro",
+   "codename": "pissarro",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-11-pro-5g-pissarro/"
+  },
+  {
+   "model": "21091116I",
+   "name": "Xiaomi 11i",
+   "codename": "pissarro",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-11-pro-5g-pissarro/"
+  },
+  {
+   "model": "21091116UC",
+   "name": "Redmi Note 11 Pro+",
+   "codename": "pissarro",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-11-pro-5g-pissarro/"
+  },
+  {
+   "model": "21091116UG",
+   "name": "Redmi Note 11 Pro+ 5G",
+   "codename": "pissarro",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-11-pro-5g-pissarro/"
+  },
+  {
+   "model": "21091116UI",
+   "name": "Xiaomi 11i HyperCharge",
+   "codename": "pissarro",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-11-pro-5g-pissarro/"
+  },
+  {
+   "model": "2109119DG",
+   "name": "Xiaomi 11 Lite 5G NE",
+   "codename": "lisa",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-11-lite-5g-ne-lisa/"
+  },
+  {
+   "model": "2109119DI",
+   "name": "Xiaomi 11 Lite NE",
+   "codename": "lisa",
+   "market": "India",
+   "url": "https://otafinder.com/devices/xiaomi-11-lite-5g-ne-lisa/"
+  },
+  {
+   "model": "211033MI",
+   "name": "POCO C31",
+   "codename": "angelicain",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-c31-angelicain/"
+  },
+  {
+   "model": "21121119SC",
+   "name": "Redmi Note 11 4G",
+   "codename": "selenes",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-11-4g-selenes/"
+  },
+  {
+   "model": "21121119SG",
+   "name": "Redmi 10 2022",
+   "codename": "selene",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-10-redmi-10-2022-selene/"
+  },
+  {
+   "model": "21121119VL",
+   "name": "Redmi 10 2022",
+   "codename": "selene",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-10-redmi-10-2022-selene/"
+  },
+  {
+   "model": "21121210C",
+   "name": "Redmi K50G",
+   "codename": "ingres",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-f4-gt-ingres/"
+  },
+  {
+   "model": "21121210G",
+   "name": "POCO F4 GT",
+   "codename": "ingres",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-f4-gt-ingres/"
+  },
+  {
+   "model": "2112123AC",
+   "name": "Xiaomi 12X",
+   "codename": "psyche",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-12x-psyche/"
+  },
+  {
+   "model": "22011119TI",
+   "name": "Redmi 10 Prime",
+   "codename": "selene",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-10-redmi-10-2022-selene/"
+  },
+  {
+   "model": "22011119UY",
+   "name": "Redmi 10 / Redmi 10 2022",
+   "codename": "selene",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-10-redmi-10-2022-selene/"
+  },
+  {
+   "model": "2201116PG",
+   "name": "POCO X4 Pro 5G",
+   "codename": "veux",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-11-pro-5g-poco-x4-pro-5g-veux/"
+  },
+  {
+   "model": "2201116PI",
+   "name": "POCO X4 Pro 5G",
+   "codename": "veux",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-11-pro-5g-poco-x4-pro-5g-veux/"
+  },
+  {
+   "model": "2201116SC",
+   "name": "Redmi Note 11E Pro",
+   "codename": "veux",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-11-pro-5g-poco-x4-pro-5g-veux/"
+  },
+  {
+   "model": "2201116SG",
+   "name": "Redmi Note 11 Pro 5G",
+   "codename": "veux",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-11-pro-5g-poco-x4-pro-5g-veux/"
+  },
+  {
+   "model": "2201116SI",
+   "name": "Redmi Note 11 Pro+ 5G",
+   "codename": "veux",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-11-pro-5g-poco-x4-pro-5g-veux/"
+  },
+  {
+   "model": "2201116SR",
+   "name": "Redmi Note 11 Pro 5G",
+   "codename": "veux",
+   "market": "Japan",
+   "url": "https://otafinder.com/devices/redmi-note-11-pro-5g-poco-x4-pro-5g-veux/"
+  },
+  {
+   "model": "2201116TG",
+   "name": "Redmi Note 11 Pro",
+   "codename": "viva",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-11-pro-4g-viva/"
+  },
+  {
+   "model": "2201116TI",
+   "name": "Redmi Note 11 Pro",
+   "codename": "vida",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-11-pro-4g-vida/"
+  },
+  {
+   "model": "2201117PG",
+   "name": "POCO M4 Pro",
+   "codename": "fleur",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-11s-4g-poco-m4-pro-4g-fleur/"
+  },
+  {
+   "model": "2201117PI",
+   "name": "POCO M4 Pro",
+   "codename": "fleur",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-11s-4g-poco-m4-pro-4g-fleur/"
+  },
+  {
+   "model": "2201117SG",
+   "name": "Redmi Note 11S",
+   "codename": "fleur",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-11s-4g-poco-m4-pro-4g-fleur/"
+  },
+  {
+   "model": "2201117SI",
+   "name": "Redmi Note 11S",
+   "codename": "fleur",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-11s-4g-poco-m4-pro-4g-fleur/"
+  },
+  {
+   "model": "2201117SL",
+   "name": "Redmi Note 11S",
+   "codename": "fleur",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-note-11s-4g-poco-m4-pro-4g-fleur/"
+  },
+  {
+   "model": "2201117SY",
+   "name": "Redmi Note 11S",
+   "codename": "fleur",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-11s-4g-poco-m4-pro-4g-fleur/"
+  },
+  {
+   "model": "2201117TG",
+   "name": "Redmi Note 11",
+   "codename": "spes",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-11-spes/"
+  },
+  {
+   "model": "2201117TI",
+   "name": "Redmi Note 11",
+   "codename": "spes",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-11-spes/"
+  },
+  {
+   "model": "2201117TL",
+   "name": "Redmi Note 11",
+   "codename": "spes",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-note-11-spes/"
+  },
+  {
+   "model": "2201117TY",
+   "name": "Redmi Note 11",
+   "codename": "spesn",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-11-nfc-spesn/"
+  },
+  {
+   "model": "22011211C",
+   "name": "Redmi K50 Pro",
+   "codename": "matisse",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-k50-pro-matisse/"
+  },
+  {
+   "model": "2201122C",
+   "name": "Xiaomi 12 Pro",
+   "codename": "zeus",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-12-pro-zeus/"
+  },
+  {
+   "model": "2201122G",
+   "name": "Xiaomi 12 Pro",
+   "codename": "zeus",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-12-pro-zeus/"
+  },
+  {
+   "model": "2201123C",
+   "name": "Xiaomi 12",
+   "codename": "cupid",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-12-cupid/"
+  },
+  {
+   "model": "2201123G",
+   "name": "Xiaomi 12",
+   "codename": "cupid",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-12-cupid/"
+  },
+  {
+   "model": "22021211RC",
+   "name": "Redmi K40S",
+   "codename": "munch",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-f4-munch/"
+  },
+  {
+   "model": "22021211RG",
+   "name": "POCO F4",
+   "codename": "munch",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-f4-munch/"
+  },
+  {
+   "model": "22021211RI",
+   "name": "POCO F4",
+   "codename": "munch",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-f4-munch/"
+  },
+  {
+   "model": "220233L2C",
+   "name": "Redmi 10A",
+   "codename": "dandelion_c3l2",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-10a-dandelion_c3l2/"
+  },
+  {
+   "model": "220233L2G",
+   "name": "Redmi 10A",
+   "codename": "dandelion_c3l2",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-10a-dandelion_c3l2/"
+  },
+  {
+   "model": "220233L2I",
+   "name": "Redmi 10A Sport",
+   "codename": "dandelion_c3l2",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-10a-dandelion_c3l2/"
+  },
+  {
+   "model": "22031116BG",
+   "name": "Redmi Note 11S 5G",
+   "codename": "opal",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-11s-5g-opal/"
+  },
+  {
+   "model": "2203121C",
+   "name": "Xiaomi 12S Ultra",
+   "codename": "thor",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-12s-ultra-thor/"
+  },
+  {
+   "model": "2203129G",
+   "name": "Xiaomi 12 Lite",
+   "codename": "taoyao",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-12-lite-taoyao/"
+  },
+  {
+   "model": "220333QAG",
+   "name": "Redmi 10C",
+   "codename": "fog",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-10c-fog/"
+  },
+  {
+   "model": "220333QBI",
+   "name": "Redmi 10 / Redmi 10 Power",
+   "codename": "fog",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-10c-fog/"
+  },
+  {
+   "model": "220333QL",
+   "name": "Redmi 10C",
+   "codename": "fog",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-10c-fog/"
+  },
+  {
+   "model": "220333QNY",
+   "name": "Redmi 10C",
+   "codename": "fog",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-10c-fog/"
+  },
+  {
+   "model": "22041211AC",
+   "name": "Redmi K50",
+   "codename": "rubens",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-k50-rubens/"
+  },
+  {
+   "model": "22041216C",
+   "name": "Redmi Note 11T Pro",
+   "codename": "xaga",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-11t-pro-poco-x4-gt-pro-xaga/"
+  },
+  {
+   "model": "22041216G",
+   "name": "POCO X4 GT",
+   "codename": "xaga",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-11t-pro-poco-x4-gt-pro-xaga/"
+  },
+  {
+   "model": "22041216I",
+   "name": "Redmi K50i",
+   "codename": "xaga",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-11t-pro-poco-x4-gt-pro-xaga/"
+  },
+  {
+   "model": "22041216UC",
+   "name": "Redmi Note 11T Pro+",
+   "codename": "xaga",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-11t-pro-poco-x4-gt-pro-xaga/"
+  },
+  {
+   "model": "22041219C",
+   "name": "Redmi Note 11E",
+   "codename": "light",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-10-5g-poco-m4-5g-light/"
+  },
+  {
+   "model": "22041219G",
+   "name": "Redmi 10 5G",
+   "codename": "light",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-10-5g-poco-m4-5g-light/"
+  },
+  {
+   "model": "22041219I",
+   "name": "Redmi 11 Prime 5G",
+   "codename": "light",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-10-5g-poco-m4-5g-light/"
+  },
+  {
+   "model": "22041219NY",
+   "name": "Redmi 10 5G",
+   "codename": "light",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-10-5g-poco-m4-5g-light/"
+  },
+  {
+   "model": "22041219PG",
+   "name": "POCO M4 5G",
+   "codename": "light",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-10-5g-poco-m4-5g-light/"
+  },
+  {
+   "model": "22041219PI",
+   "name": "POCO M4 5G",
+   "codename": "light",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-10-5g-poco-m4-5g-light/"
+  },
+  {
+   "model": "22061218C",
+   "name": "Xiaomi MIX Fold 2",
+   "codename": "zizhan",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-mix-fold-2-zizhan/"
+  },
+  {
+   "model": "2206122SC",
+   "name": "Xiaomi 12S Pro",
+   "codename": "unicorn",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-12s-pro-unicorn/"
+  },
+  {
+   "model": "2206123SC",
+   "name": "Xiaomi 12S",
+   "codename": "mayfly",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-12s-mayfly/"
+  },
+  {
+   "model": "2207117BPG",
+   "name": "POCO M5s",
+   "codename": "rosemary_p",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-m5s-rosemary_p/"
+  },
+  {
+   "model": "22071212AG",
+   "name": "Xiaomi 12T",
+   "codename": "plato",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-12t-plato/"
+  },
+  {
+   "model": "22071219AI",
+   "name": "Redmi 11 Prime",
+   "codename": "rock",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-m5-rock/"
+  },
+  {
+   "model": "22071219CG",
+   "name": "POCO M5",
+   "codename": "rock",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-m5-rock/"
+  },
+  {
+   "model": "22071219CI",
+   "name": "POCO M5",
+   "codename": "rock",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-m5-rock/"
+  },
+  {
+   "model": "2207122MC",
+   "name": "Xiaomi 12 Pro Dimensity",
+   "codename": "daumier",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-12-pro-dimensity-daumier/"
+  },
+  {
+   "model": "220733SFG",
+   "name": "Redmi A1+",
+   "codename": "ice",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-a1-poco-c50-ice/"
+  },
+  {
+   "model": "220733SG",
+   "name": "Redmi A1",
+   "codename": "ice",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-a1-poco-c50-ice/"
+  },
+  {
+   "model": "220733SI",
+   "name": "Redmi A1",
+   "codename": "ice",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-a1-poco-c50-ice/"
+  },
+  {
+   "model": "220733SL",
+   "name": "Redmi A1",
+   "codename": "ice",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-a1-poco-c50-ice/"
+  },
+  {
+   "model": "220733SPI",
+   "name": "POCO C50",
+   "codename": "ice",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-a1-poco-c50-ice/"
+  },
+  {
+   "model": "220743FI",
+   "name": "Redmi A1+",
+   "codename": "ice",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-a1-poco-c50-ice/"
+  },
+  {
+   "model": "22081212C",
+   "name": "Xiaomi 12T Pro",
+   "codename": "diting",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-12t-pro-diting/"
+  },
+  {
+   "model": "22081212R",
+   "name": "Xiaomi 12T Pro",
+   "codename": "diting",
+   "market": "Japan",
+   "url": "https://otafinder.com/devices/xiaomi-12t-pro-diting/"
+  },
+  {
+   "model": "22081212UG",
+   "name": "Xiaomi 12T Pro",
+   "codename": "diting",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-12t-pro-diting/"
+  },
+  {
+   "model": "22081281AC",
+   "name": "Xiaomi Pad 5 Pro 12.4",
+   "codename": "dagu",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-5-pro-12-4-dagu/"
+  },
+  {
+   "model": "22081283G",
+   "name": "Redmi Pad",
+   "codename": "yunluo",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-yunluo/"
+  },
+  {
+   "model": "22087RA4DI",
+   "name": "Redmi Note 11 SE",
+   "codename": "rosemary",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-10s-rosemary/"
+  },
+  {
+   "model": "2209116AG",
+   "name": "Redmi Note 12 Pro",
+   "codename": "sweet_k6a",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-12-pro-4g-sweet_k6a/"
+  },
+  {
+   "model": "2209129SC",
+   "name": "Xiaomi Civi 2",
+   "codename": "ziyi",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-civi-2-13-lite-ziyi/"
+  },
+  {
+   "model": "2210129SG",
+   "name": "Xiaomi 13 Lite",
+   "codename": "ziyi",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-civi-2-13-lite-ziyi/"
+  },
+  {
+   "model": "22101316C",
+   "name": "Redmi Note 12 Pro",
+   "codename": "ruby",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-12-pro-pro-5g-ruby/"
+  },
+  {
+   "model": "22101316G",
+   "name": "Redmi Note 12 Pro 5G",
+   "codename": "ruby",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-12-pro-pro-5g-ruby/"
+  },
+  {
+   "model": "22101316I",
+   "name": "Redmi Note 12 Pro 5G",
+   "codename": "ruby",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-12-pro-pro-5g-ruby/"
+  },
+  {
+   "model": "22101316UC",
+   "name": "Redmi Note 12 Discovery Edition",
+   "codename": "ruby",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-12-pro-pro-5g-ruby/"
+  },
+  {
+   "model": "22101316UCP",
+   "name": "Redmi Note 12 Pro+",
+   "codename": "ruby",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-12-pro-pro-5g-ruby/"
+  },
+  {
+   "model": "22101316UG",
+   "name": "Redmi Note 12 Pro+ 5G",
+   "codename": "ruby",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-12-pro-pro-5g-ruby/"
+  },
+  {
+   "model": "22101316UP",
+   "name": "Redmi Note 12 Pro+ 5G",
+   "codename": "ruby",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-12-pro-pro-5g-ruby/"
+  },
+  {
+   "model": "22101317C",
+   "name": "Redmi Note 12 5G",
+   "codename": "sunstone",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-12-5g-sunstone/"
+  },
+  {
+   "model": "22101320C",
+   "name": "Redmi Note 12 Pro Speed",
+   "codename": "redwood",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-x5-pro-5g-redwood/"
+  },
+  {
+   "model": "22101320G",
+   "name": "POCO X5 Pro 5G",
+   "codename": "redwood",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-x5-pro-5g-redwood/"
+  },
+  {
+   "model": "22101320I",
+   "name": "POCO X5 Pro 5G",
+   "codename": "redwood",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-x5-pro-5g-redwood/"
+  },
+  {
+   "model": "2210132C",
+   "name": "Xiaomi 13 Pro",
+   "codename": "nuwa",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-13-pro-nuwa/"
+  },
+  {
+   "model": "2210132G",
+   "name": "Xiaomi 13 Pro",
+   "codename": "nuwa",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-13-pro-nuwa/"
+  },
+  {
+   "model": "2211133C",
+   "name": "Xiaomi 13",
+   "codename": "fuxi",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-13-fuxi/"
+  },
+  {
+   "model": "2211133G",
+   "name": "Xiaomi 13",
+   "codename": "fuxi",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-13-fuxi/"
+  },
+  {
+   "model": "22120RN86G",
+   "name": "Redmi 12C",
+   "codename": "earth",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-12c-poco-c55-earth/"
+  },
+  {
+   "model": "22120RN86I",
+   "name": "Redmi 12C",
+   "codename": "earth",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-12c-poco-c55-earth/"
+  },
+  {
+   "model": "22122RK93C",
+   "name": "Redmi K60E",
+   "codename": "rembrandt",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-k60e-rembrandt/"
+  },
+  {
+   "model": "22126RN91Y",
+   "name": "Redmi 12C",
+   "codename": "earth",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-12c-poco-c55-earth/"
+  },
+  {
+   "model": "22127PC95I",
+   "name": "POCO C55",
+   "codename": "earth",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-12c-poco-c55-earth/"
+  },
+  {
+   "model": "22127RK46C",
+   "name": "Redmi K60 Pro",
+   "codename": "socrates",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-k60-pro-socrates/"
+  },
+  {
+   "model": "2212ARNC4L",
+   "name": "Redmi 12C",
+   "codename": "earth",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-12c-poco-c55-earth/"
+  },
+  {
+   "model": "22200414R",
+   "name": "Xiaomi 12T Pro",
+   "codename": "diting",
+   "market": "Japan",
+   "url": "https://otafinder.com/devices/xiaomi-12t-pro-diting/"
+  },
+  {
+   "model": "23013RK75C",
+   "name": "Redmi K60",
+   "codename": "mondrian",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-f5-pro-mondrian/"
+  },
+  {
+   "model": "23021RAA2Y",
+   "name": "Redmi Note 12",
+   "codename": "topaz",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-12-4g-nfc-topaz/"
+  },
+  {
+   "model": "23021RAAEG",
+   "name": "Redmi Note 12",
+   "codename": "tapas",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-12-4g-tapas/"
+  },
+  {
+   "model": "23026RN54G",
+   "name": "Redmi A2",
+   "codename": "water",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-a2-a2-poco-c51-water/"
+  },
+  {
+   "model": "23027RAD4I",
+   "name": "Redmi Note 12",
+   "codename": "tapas",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-12-4g-tapas/"
+  },
+  {
+   "model": "23028RA60L",
+   "name": "Redmi Note 12",
+   "codename": "tapas",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-note-12-4g-tapas/"
+  },
+  {
+   "model": "23028RN4DG",
+   "name": "Redmi A2",
+   "codename": "water",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-a2-a2-poco-c51-water/"
+  },
+  {
+   "model": "23028RNCAG",
+   "name": "Redmi A2+",
+   "codename": "water",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-a2-a2-poco-c51-water/"
+  },
+  {
+   "model": "2302EPCC4H",
+   "name": "POCO C51",
+   "codename": "water",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-a2-a2-poco-c51-water/"
+  },
+  {
+   "model": "23030RAC7Y",
+   "name": "Redmi Note 12S",
+   "codename": "sea",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-12s-sea/"
+  },
+  {
+   "model": "2303CRA44A",
+   "name": "Redmi Note 12S",
+   "codename": "sea",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-12s-sea/"
+  },
+  {
+   "model": "2303ERA42L",
+   "name": "Redmi Note 12S",
+   "codename": "sea",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-note-12s-sea/"
+  },
+  {
+   "model": "23043RP34C",
+   "name": "Xiaomi Pad 6",
+   "codename": "pipa",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-6-pipa/"
+  },
+  {
+   "model": "23043RP34G",
+   "name": "Xiaomi Pad 6",
+   "codename": "pipa",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-pad-6-pipa/"
+  },
+  {
+   "model": "23043RP34I",
+   "name": "Xiaomi Pad 6",
+   "codename": "pipa",
+   "market": "India",
+   "url": "https://otafinder.com/devices/xiaomi-pad-6-pipa/"
+  },
+  {
+   "model": "23046PNC9C",
+   "name": "Xiaomi Civi 3",
+   "codename": "yuechu",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-civi-3-yuechu/"
+  },
+  {
+   "model": "23046RP50C",
+   "name": "Xiaomi Pad 6 Pro",
+   "codename": "liuqin",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-6-pro-liuqin/"
+  },
+  {
+   "model": "23049PCD8G",
+   "name": "POCO F5",
+   "codename": "marble",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-f5-marble/"
+  },
+  {
+   "model": "23049PCD8I",
+   "name": "POCO F5",
+   "codename": "marble",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-f5-marble/"
+  },
+  {
+   "model": "23049RAD8C",
+   "name": "Redmi Note 12 Turbo",
+   "codename": "marble",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-f5-marble/"
+  },
+  {
+   "model": "2304FPN6DC",
+   "name": "Xiaomi 13 Ultra",
+   "codename": "ishtar",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-13-ultra-ishtar/"
+  },
+  {
+   "model": "2304FPN6DG",
+   "name": "Xiaomi 13 Ultra",
+   "codename": "ishtar",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-13-ultra-ishtar/"
+  },
+  {
+   "model": "23053RN02A",
+   "name": "Redmi 12",
+   "codename": "fire",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-12-fire/"
+  },
+  {
+   "model": "23053RN02I",
+   "name": "Redmi 12",
+   "codename": "fire",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-12-fire/"
+  },
+  {
+   "model": "23053RN02L",
+   "name": "Redmi 12",
+   "codename": "fire",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-12-fire/"
+  },
+  {
+   "model": "23053RN02Y",
+   "name": "Redmi 12",
+   "codename": "fire",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-12-fire/"
+  },
+  {
+   "model": "23054RA19C",
+   "name": "Redmi Note 12T Pro",
+   "codename": "pearl",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-12t-pro-pearl/"
+  },
+  {
+   "model": "2305EPCC4G",
+   "name": "POCO C51",
+   "codename": "water",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-a2-a2-poco-c51-water/"
+  },
+  {
+   "model": "2306EPN60G",
+   "name": "Xiaomi 13T",
+   "codename": "aristotle",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-13t-aristotle/"
+  },
+  {
+   "model": "23073RPBFC",
+   "name": "Redmi Pad SE",
+   "codename": "xun",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-pad-se-xun/"
+  },
+  {
+   "model": "23073RPBFG",
+   "name": "Redmi Pad SE",
+   "codename": "xun",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-se-xun/"
+  },
+  {
+   "model": "23073RPBFL",
+   "name": "Redmi Pad SE",
+   "codename": "xun",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-pad-se-xun/"
+  },
+  {
+   "model": "23076PC4BI",
+   "name": "POCO M6 Pro 5G",
+   "codename": "sky",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-12-5g-poco-m6-pro-5g-sky/"
+  },
+  {
+   "model": "23076RA4BR",
+   "name": "Redmi 12 5G",
+   "codename": "sky",
+   "market": "Japan",
+   "url": "https://otafinder.com/devices/redmi-12-5g-poco-m6-pro-5g-sky/"
+  },
+  {
+   "model": "23076RN8DY",
+   "name": "Redmi 12 5G",
+   "codename": "sky",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-12-5g-poco-m6-pro-5g-sky/"
+  },
+  {
+   "model": "23078PND5G",
+   "name": "Xiaomi 13T Pro",
+   "codename": "corot",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-13t-pro-corot/"
+  },
+  {
+   "model": "23078RKD5C",
+   "name": "Redmi K60 Ultra",
+   "codename": "corot",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-13t-pro-corot/"
+  },
+  {
+   "model": "2307BRPDCC",
+   "name": "Xiaomi Pad 6 Max 14",
+   "codename": "yudi",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-6-max-14-yudi/"
+  },
+  {
+   "model": "23088PND5R",
+   "name": "Xiaomi 13T Pro",
+   "codename": "corot",
+   "market": "Japan",
+   "url": "https://otafinder.com/devices/xiaomi-13t-pro-corot/"
+  },
+  {
+   "model": "2308CPXD0C",
+   "name": "Xiaomi MIX Fold 3",
+   "codename": "babylon",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mix-fold-3-babylon/"
+  },
+  {
+   "model": "23090RA98C",
+   "name": "Redmi Note 13 Pro+",
+   "codename": "zircon",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-13-pro-5g-zircon/"
+  },
+  {
+   "model": "23090RA98G",
+   "name": "Redmi Note 13 Pro+ 5G",
+   "codename": "zircon",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-13-pro-5g-zircon/"
+  },
+  {
+   "model": "23090RA98I",
+   "name": "Redmi Note 13 Pro+ 5G",
+   "codename": "zircon",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-13-pro-5g-zircon/"
+  },
+  {
+   "model": "23100RN82L",
+   "name": "Redmi 13C",
+   "codename": "gale",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-13c-poco-c65-gale/"
+  },
+  {
+   "model": "23106RN0DA",
+   "name": "Redmi 13C",
+   "codename": "gale",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-13c-poco-c65-gale/"
+  },
+  {
+   "model": "23108RN04Y",
+   "name": "Redmi 13C",
+   "codename": "gale",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-13c-poco-c65-gale/"
+  },
+  {
+   "model": "2310FPCA4G",
+   "name": "POCO C65",
+   "codename": "gale",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-13c-poco-c65-gale/"
+  },
+  {
+   "model": "2310FPCA4I",
+   "name": "POCO C65",
+   "codename": "gale",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-13c-poco-c65-gale/"
+  },
+  {
+   "model": "23113RKC6C",
+   "name": "Redmi K70",
+   "codename": "vermeer",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-f6-pro-vermeer/"
+  },
+  {
+   "model": "23113RKC6G",
+   "name": "POCO F6 Pro",
+   "codename": "vermeer",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-f6-pro-vermeer/"
+  },
+  {
+   "model": "23116PN5BC",
+   "name": "Xiaomi 14 Pro",
+   "codename": "shennong",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-14-pro-ti-shennong/"
+  },
+  {
+   "model": "23117RA68G",
+   "name": "Redmi Note 13 Pro",
+   "codename": "emerald",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-13-pro-4g-poco-m6-pro-emerald/"
+  },
+  {
+   "model": "23117RK66C",
+   "name": "Redmi K70 Pro",
+   "codename": "manet",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-k70-pro-manet/"
+  },
+  {
+   "model": "2311BPN23C",
+   "name": "Xiaomi 14 Pro",
+   "codename": "shennong",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-14-pro-ti-shennong/"
+  },
+  {
+   "model": "2311DRK48C",
+   "name": "Redmi K70E",
+   "codename": "duchamp",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-x6-pro-5g-duchamp/"
+  },
+  {
+   "model": "2311DRK48G",
+   "name": "POCO X6 Pro 5G",
+   "codename": "duchamp",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-x6-pro-5g-duchamp/"
+  },
+  {
+   "model": "2311DRK48I",
+   "name": "POCO X6 Pro 5G",
+   "codename": "duchamp",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-x6-pro-5g-duchamp/"
+  },
+  {
+   "model": "2311DRN14I",
+   "name": "Redmi 13C",
+   "codename": "gale",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-13c-poco-c65-gale/"
+  },
+  {
+   "model": "2311FRAFDC",
+   "name": "Redmi Note 13R Pro",
+   "codename": "gold",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-13-5g-poco-x6-neo-5g-gold/"
+  },
+  {
+   "model": "23122PCD1G",
+   "name": "POCO X6 5G",
+   "codename": "garnet",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-13-pro-5g-poco-x6-5g-garnet/"
+  },
+  {
+   "model": "23122PCD1I",
+   "name": "POCO X6 5G",
+   "codename": "garnet",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-13-pro-5g-poco-x6-5g-garnet/"
+  },
+  {
+   "model": "23124RA7EO",
+   "name": "Redmi Note 13",
+   "codename": "sapphiren",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-13-nfc-sapphiren/"
+  },
+  {
+   "model": "23124RN87G",
+   "name": "Redmi 13C 5G",
+   "codename": "air",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-13r-5g-13c-5g-air/"
+  },
+  {
+   "model": "23124RN87I",
+   "name": "Redmi 13C 5G",
+   "codename": "air",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-13r-5g-13c-5g-air/"
+  },
+  {
+   "model": "23127PN0CC",
+   "name": "Xiaomi 14",
+   "codename": "houji",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-14-houji/"
+  },
+  {
+   "model": "23127PN0CG",
+   "name": "Xiaomi 14",
+   "codename": "houji",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-14-houji/"
+  },
+  {
+   "model": "23129RA5FL",
+   "name": "Redmi Note 13",
+   "codename": "sapphire",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-note-13-sapphire/"
+  },
+  {
+   "model": "23129RAA4G",
+   "name": "Redmi Note 13",
+   "codename": "sapphire",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-13-sapphire/"
+  },
+  {
+   "model": "23129RN51H",
+   "name": "Redmi A3",
+   "codename": "blue",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-a3-blue/"
+  },
+  {
+   "model": "23129RN51X",
+   "name": "Redmi A3",
+   "codename": "blue",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-a3-blue/"
+  },
+  {
+   "model": "2312BPC51H",
+   "name": "POCO C61",
+   "codename": "blue",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-a3-blue/"
+  },
+  {
+   "model": "2312BPC51X",
+   "name": "POCO C61",
+   "codename": "blue",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-a3-blue/"
+  },
+  {
+   "model": "2312CRAD3C",
+   "name": "Redmi Note 13 Pro 5G",
+   "codename": "garnet",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-13-pro-5g-poco-x6-5g-garnet/"
+  },
+  {
+   "model": "2312CRNCCL",
+   "name": "Redmi A3",
+   "codename": "blue",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-a3-blue/"
+  },
+  {
+   "model": "2312DRA50C",
+   "name": "Redmi Note 13 Pro 5G",
+   "codename": "garnet",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-13-pro-5g-poco-x6-5g-garnet/"
+  },
+  {
+   "model": "2312DRA50G",
+   "name": "Redmi Note 13 Pro 5G",
+   "codename": "garnet",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-13-pro-5g-poco-x6-5g-garnet/"
+  },
+  {
+   "model": "2312DRA50I",
+   "name": "Redmi Note 13 Pro 5G",
+   "codename": "garnet",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-13-pro-5g-poco-x6-5g-garnet/"
+  },
+  {
+   "model": "2312DRAABC",
+   "name": "Redmi Note 13 5G",
+   "codename": "gold",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-13-5g-poco-x6-neo-5g-gold/"
+  },
+  {
+   "model": "2312DRAABG",
+   "name": "Redmi Note 13 5G",
+   "codename": "gold",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-13-5g-poco-x6-neo-5g-gold/"
+  },
+  {
+   "model": "2312DRAABI",
+   "name": "Redmi Note 13 5G",
+   "codename": "gold",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-13-5g-poco-x6-neo-5g-gold/"
+  },
+  {
+   "model": "2312FPCA6G",
+   "name": "POCO M6 Pro",
+   "codename": "emerald",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-13-pro-4g-poco-m6-pro-emerald/"
+  },
+  {
+   "model": "24018RPACG",
+   "name": "Xiaomi Pad 6S Pro 12.4",
+   "codename": "sheng",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-pad-6s-pro-12-4-sheng/"
+  },
+  {
+   "model": "24030PN60G",
+   "name": "Xiaomi 14 Ultra",
+   "codename": "aurora",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-14-ultra-aurora/"
+  },
+  {
+   "model": "24031PN0DC",
+   "name": "Xiaomi 14 Ultra",
+   "codename": "aurora",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-14-ultra-aurora/"
+  },
+  {
+   "model": "24040RA98R",
+   "name": "Redmi Note 13 Pro+ 5G",
+   "codename": "zircon",
+   "market": "Japan",
+   "url": "https://otafinder.com/devices/redmi-note-13-pro-5g-zircon/"
+  },
+  {
+   "model": "24040RN64Y",
+   "name": "Redmi 13 / Redmi 13x",
+   "codename": "moon",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-13-poco-m6-moon/"
+  },
+  {
+   "model": "24044RN32L",
+   "name": "Redmi A3x",
+   "codename": "klein",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-a3x-klein/"
+  },
+  {
+   "model": "24048RN6CG",
+   "name": "Redmi A3x",
+   "codename": "klein",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-a3x-klein/"
+  },
+  {
+   "model": "24048RN6CI",
+   "name": "Redmi A3x",
+   "codename": "klein",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-a3x-klein/"
+  },
+  {
+   "model": "24049RN28L",
+   "name": "Redmi 13 / Redmi 13x",
+   "codename": "moon",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-13-poco-m6-moon/"
+  },
+  {
+   "model": "2404APC5FG",
+   "name": "POCO M6",
+   "codename": "moon",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-13-poco-m6-moon/"
+  },
+  {
+   "model": "2404ARN45A",
+   "name": "Redmi 13 / Redmi 13x",
+   "codename": "moon",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-13-poco-m6-moon/"
+  },
+  {
+   "model": "24053PY09C",
+   "name": "Xiaomi Civi 4 Pro",
+   "codename": "chenfeng",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-civi-4-pro-chenfeng/"
+  },
+  {
+   "model": "24053PY09I",
+   "name": "Xiaomi 14 Civi",
+   "codename": "chenfeng",
+   "market": "India",
+   "url": "https://otafinder.com/devices/xiaomi-civi-4-pro-chenfeng/"
+  },
+  {
+   "model": "2405CPCFBG",
+   "name": "POCO Pad",
+   "codename": "dizi",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-pro-poco-pad-dizi/"
+  },
+  {
+   "model": "2405CPX3DC",
+   "name": "Xiaomi MIX Flip",
+   "codename": "ruyi",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mix-flip-ruyi/"
+  },
+  {
+   "model": "2405CPX3DG",
+   "name": "Xiaomi MIX Flip",
+   "codename": "ruyi",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/mix-flip-ruyi/"
+  },
+  {
+   "model": "2405CRPFDC",
+   "name": "Redmi Pad Pro",
+   "codename": "dizi",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-pad-pro-poco-pad-dizi/"
+  },
+  {
+   "model": "2405CRPFDG",
+   "name": "Redmi Pad Pro",
+   "codename": "dizi",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-pro-poco-pad-dizi/"
+  },
+  {
+   "model": "2405CRPFDI",
+   "name": "Redmi Pad Pro",
+   "codename": "dizi",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-pad-pro-poco-pad-dizi/"
+  },
+  {
+   "model": "24066PC95I",
+   "name": "POCO M6 Plus 5G",
+   "codename": "breeze",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-13r-breeze/"
+  },
+  {
+   "model": "24069PC21G",
+   "name": "POCO F6",
+   "codename": "peridot",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-f6-peridot/"
+  },
+  {
+   "model": "24069PC21I",
+   "name": "POCO F6",
+   "codename": "peridot",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-f6-peridot/"
+  },
+  {
+   "model": "24069RA21C",
+   "name": "Redmi Turbo 3",
+   "codename": "peridot",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-f6-peridot/"
+  },
+  {
+   "model": "2406APNFAG",
+   "name": "Xiaomi 14T",
+   "codename": "degas",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-14t-degas/"
+  },
+  {
+   "model": "2406ERN9CC",
+   "name": "Redmi Note 13R",
+   "codename": "breeze",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-13r-breeze/"
+  },
+  {
+   "model": "2406ERN9CI",
+   "name": "Redmi 13 5G",
+   "codename": "breeze",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-13r-breeze/"
+  },
+  {
+   "model": "24072PX77C",
+   "name": "Xiaomi MIX Fold 4",
+   "codename": "goku",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mix-fold-4-goku/"
+  },
+  {
+   "model": "24074RPD2C",
+   "name": "Redmi Pad Pro 5G",
+   "codename": "ruan",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-pad-pro-5g-poco-pad-5g-ruan/"
+  },
+  {
+   "model": "24074RPD2G",
+   "name": "Redmi Pad Pro 5G",
+   "codename": "ruan",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-pro-5g-poco-pad-5g-ruan/"
+  },
+  {
+   "model": "24075RP89G",
+   "name": "Redmi Pad SE 8.7",
+   "codename": "flare",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-se-8-7-5g-flare/"
+  },
+  {
+   "model": "24076RP19G",
+   "name": "Redmi Pad SE 8.7 4G",
+   "codename": "spark",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-se-8-7-4g-spark/"
+  },
+  {
+   "model": "24076RP19I",
+   "name": "Redmi Pad SE 4G",
+   "codename": "spark",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-pad-se-8-7-4g-spark/"
+  },
+  {
+   "model": "2407FPN8EG",
+   "name": "Xiaomi 14T Pro",
+   "codename": "rothko",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-14t-pro-rothko/"
+  },
+  {
+   "model": "2407FPN8ER",
+   "name": "Xiaomi 14T Pro",
+   "codename": "rothko",
+   "market": "Japan",
+   "url": "https://otafinder.com/devices/xiaomi-14t-pro-rothko/"
+  },
+  {
+   "model": "2407FRK8EC",
+   "name": "Redmi K70 Ultra",
+   "codename": "rothko",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-14t-pro-rothko/"
+  },
+  {
+   "model": "24090RA29C",
+   "name": "Redmi Note 14 Pro",
+   "codename": "malachite",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-14-pro-5g-poco-x7-malachite/"
+  },
+  {
+   "model": "24090RA29G",
+   "name": "Redmi Note 14 Pro 5G",
+   "codename": "malachite",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-14-pro-5g-poco-x7-malachite/"
+  },
+  {
+   "model": "24090RA29I",
+   "name": "Redmi Note 14 Pro 5G",
+   "codename": "malachite",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-14-pro-5g-poco-x7-malachite/"
+  },
+  {
+   "model": "24091RPADC",
+   "name": "Xiaomi Pad 7 Pro",
+   "codename": "muyu",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-7-pro-muyu/"
+  },
+  {
+   "model": "24091RPADG",
+   "name": "Xiaomi Pad 7 Pro",
+   "codename": "muyu",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-pad-7-pro-muyu/"
+  },
+  {
+   "model": "24094RAD4C",
+   "name": "Redmi Note 14 5G / Redmi Note 15R Pro",
+   "codename": "beryl",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-14-5g-poco-m7-pro-5g-beryl/"
+  },
+  {
+   "model": "24094RAD4G",
+   "name": "Redmi Note 14 5G",
+   "codename": "beryl",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-14-5g-poco-m7-pro-5g-beryl/"
+  },
+  {
+   "model": "24094RAD4I",
+   "name": "Redmi Note 14 5G",
+   "codename": "beryl",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-14-5g-poco-m7-pro-5g-beryl/"
+  },
+  {
+   "model": "24095PCADG",
+   "name": "POCO X7",
+   "codename": "malachite",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-14-pro-5g-poco-x7-malachite/"
+  },
+  {
+   "model": "24095PCADI",
+   "name": "POCO X7",
+   "codename": "malachite",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-14-pro-5g-poco-x7-malachite/"
+  },
+  {
+   "model": "2409BRN2CA",
+   "name": "Redmi 14C",
+   "codename": "lake",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-14c-17c-a3-pro-poco-c75-lake/"
+  },
+  {
+   "model": "2409BRN2CG",
+   "name": "Redmi A3 Pro",
+   "codename": "lake",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-14c-17c-a3-pro-poco-c75-lake/"
+  },
+  {
+   "model": "2409BRN2CL",
+   "name": "Redmi 14C",
+   "codename": "lake",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-14c-17c-a3-pro-poco-c75-lake/"
+  },
+  {
+   "model": "2409BRN2CY",
+   "name": "Redmi 14C",
+   "codename": "lake",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-14c-17c-a3-pro-poco-c75-lake/"
+  },
+  {
+   "model": "2409FPCC4G",
+   "name": "POCO M7 Pro 5G",
+   "codename": "beryl",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-14-5g-poco-m7-pro-5g-beryl/"
+  },
+  {
+   "model": "2409FPCC4I",
+   "name": "POCO M7 Pro 5G",
+   "codename": "beryl",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-14-5g-poco-m7-pro-5g-beryl/"
+  },
+  {
+   "model": "24108PCE2I",
+   "name": "POCO M7 5G",
+   "codename": "flame",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-14r-5g-flame/"
+  },
+  {
+   "model": "2410CRP4CC",
+   "name": "Xiaomi Pad 7",
+   "codename": "uke",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-7-poco-pad-x1-uke/"
+  },
+  {
+   "model": "2410CRP4CG",
+   "name": "Xiaomi Pad 7",
+   "codename": "uke",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-pad-7-poco-pad-x1-uke/"
+  },
+  {
+   "model": "2410CRP4CI",
+   "name": "Xiaomi Pad 7",
+   "codename": "uke",
+   "market": "India",
+   "url": "https://otafinder.com/devices/xiaomi-pad-7-poco-pad-x1-uke/"
+  },
+  {
+   "model": "2410DPN6CC",
+   "name": "Xiaomi 15 Pro",
+   "codename": "haotian",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-15-pro-haotian/"
+  },
+  {
+   "model": "2410FPCC5G",
+   "name": "POCO C75",
+   "codename": "lake",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-14c-17c-a3-pro-poco-c75-lake/"
+  },
+  {
+   "model": "24115RA8EC",
+   "name": "Redmi Note 14 Pro+",
+   "codename": "amethyst",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-14-pro-5g-amethyst/"
+  },
+  {
+   "model": "24115RA8EG",
+   "name": "Redmi Note 14 Pro+ 5G",
+   "codename": "amethyst",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-14-pro-5g-amethyst/"
+  },
+  {
+   "model": "24115RA8EI",
+   "name": "Redmi Note 14 Pro+ 5G",
+   "codename": "amethyst",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-14-pro-5g-amethyst/"
+  },
+  {
+   "model": "24116PCC1I",
+   "name": "POCO C75 5G",
+   "codename": "warm",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-a4-5g-poco-c75-5g-warm/"
+  },
+  {
+   "model": "24116RACCG",
+   "name": "Redmi Note 14 Pro",
+   "codename": "obsidian",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-14-pro-4g-obsidian/"
+  },
+  {
+   "model": "24116RNC1I",
+   "name": "Redmi A4 5G",
+   "codename": "warm",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-a4-5g-poco-c75-5g-warm/"
+  },
+  {
+   "model": "24117RK2CC",
+   "name": "Redmi K80",
+   "codename": "zorn",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-f7-pro-zorn/"
+  },
+  {
+   "model": "24117RK2CG",
+   "name": "POCO F7 Pro",
+   "codename": "zorn",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-f7-pro-zorn/"
+  },
+  {
+   "model": "24117RN76E",
+   "name": "Redmi Note 14",
+   "codename": "tanzanite",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-14-4g-tanzanite/"
+  },
+  {
+   "model": "24117RN76G",
+   "name": "Redmi Note 14",
+   "codename": "tanzanite",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-14-4g-tanzanite/"
+  },
+  {
+   "model": "24117RN76L",
+   "name": "Redmi Note 14",
+   "codename": "tanzanite",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-note-14-4g-tanzanite/"
+  },
+  {
+   "model": "24117RN76O",
+   "name": "Redmi Note 14",
+   "codename": "tanzanite",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-14-4g-tanzanite/"
+  },
+  {
+   "model": "2411DRN47I",
+   "name": "Redmi 14C 5G",
+   "codename": "flame",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-14r-5g-flame/"
+  },
+  {
+   "model": "24122RKC7C",
+   "name": "Redmi K80 Pro",
+   "codename": "miro",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-k80-pro-poco-f7-ultra-miro/"
+  },
+  {
+   "model": "24122RKC7G",
+   "name": "POCO F7 Ultra",
+   "codename": "miro",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-k80-pro-poco-f7-ultra-miro/"
+  },
+  {
+   "model": "24129PN74C",
+   "name": "Xiaomi 15",
+   "codename": "dada",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-15-dada/"
+  },
+  {
+   "model": "24129PN74G",
+   "name": "Xiaomi 15",
+   "codename": "dada",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-15-dada/"
+  },
+  {
+   "model": "24129PN74I",
+   "name": "Xiaomi 15",
+   "codename": "dada",
+   "market": "India",
+   "url": "https://otafinder.com/devices/xiaomi-15-dada/"
+  },
+  {
+   "model": "24129RT7CC",
+   "name": "Redmi Turbo 4",
+   "codename": "rodin",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-x7-pro-rodin/"
+  },
+  {
+   "model": "2412DPC0AG",
+   "name": "POCO X7 Pro",
+   "codename": "rodin",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-x7-pro-rodin/"
+  },
+  {
+   "model": "2412DPC0AI",
+   "name": "POCO X7 Pro",
+   "codename": "rodin",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-x7-pro-rodin/"
+  },
+  {
+   "model": "25010PN30C",
+   "name": "Xiaomi 15 Ultra",
+   "codename": "xuanyuan",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-15-ultra-xuanyuan/"
+  },
+  {
+   "model": "25010PN30G",
+   "name": "Xiaomi 15 Ultra",
+   "codename": "xuanyuan",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-15-ultra-xuanyuan/"
+  },
+  {
+   "model": "25010PN30I",
+   "name": "Xiaomi 15 Ultra",
+   "codename": "xuanyuan",
+   "market": "India",
+   "url": "https://otafinder.com/devices/xiaomi-15-ultra-xuanyuan/"
+  },
+  {
+   "model": "25019PNF3C",
+   "name": "Xiaomi 15 Ultra",
+   "codename": "xuanyuan",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-15-ultra-xuanyuan/"
+  },
+  {
+   "model": "25028PC03G",
+   "name": "POCO C71",
+   "codename": "serenity",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-a5-a7-poco-c71-c81x-serenity/"
+  },
+  {
+   "model": "25028PC03I",
+   "name": "POCO C71",
+   "codename": "serenity",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-a5-a7-poco-c71-c81x-serenity/"
+  },
+  {
+   "model": "25028RN03A",
+   "name": "Redmi A5",
+   "codename": "serenity",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-a5-a7-poco-c71-c81x-serenity/"
+  },
+  {
+   "model": "25028RN03I",
+   "name": "Redmi A5",
+   "codename": "serenity",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-a5-a7-poco-c71-c81x-serenity/"
+  },
+  {
+   "model": "25028RN03L",
+   "name": "Redmi A5",
+   "codename": "serenity",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-a5-a7-poco-c71-c81x-serenity/"
+  },
+  {
+   "model": "25028RN03Y",
+   "name": "Redmi A5",
+   "codename": "serenity",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-a5-a7-poco-c71-c81x-serenity/"
+  },
+  {
+   "model": "2502FRA65G",
+   "name": "Redmi Note 14S",
+   "codename": "emerald_r",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-14s-emerald_r/"
+  },
+  {
+   "model": "25032RP42C",
+   "name": "Xiaomi Pad 7 Ultra",
+   "codename": "jinghu",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-7-ultra-jinghu/"
+  },
+  {
+   "model": "25040RP0AC",
+   "name": "Redmi Pad 2",
+   "codename": "taiko",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-pad-2-taiko/"
+  },
+  {
+   "model": "25040RP0AE",
+   "name": "Redmi Pad 2",
+   "codename": "taiko",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-pad-2-taiko/"
+  },
+  {
+   "model": "25040RP0AG",
+   "name": "Redmi Pad 2",
+   "codename": "taiko",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-2-taiko/"
+  },
+  {
+   "model": "25040RP0AI",
+   "name": "Redmi Pad 2",
+   "codename": "taiko",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-pad-2-taiko/"
+  },
+  {
+   "model": "25040RP0AL",
+   "name": "Redmi Pad 2",
+   "codename": "taiko",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-pad-2-taiko/"
+  },
+  {
+   "model": "25042PN24C",
+   "name": "Xiaomi 15S Pro",
+   "codename": "dijun",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-15s-pro-dijun/"
+  },
+  {
+   "model": "25053PC47G",
+   "name": "POCO F7",
+   "codename": "onyx",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-f7-onyx/"
+  },
+  {
+   "model": "25053PC47I",
+   "name": "POCO F7",
+   "codename": "onyx",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-f7-onyx/"
+  },
+  {
+   "model": "25053RP5CC",
+   "name": "Xiaomi Pad 7S Pro 12.5",
+   "codename": "violin",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-7s-pro-12-5-violin/"
+  },
+  {
+   "model": "25053RT47C",
+   "name": "Redmi Turbo 4 Pro",
+   "codename": "onyx",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-f7-onyx/"
+  },
+  {
+   "model": "25057PC09I",
+   "name": "POCO M7 Plus 5G",
+   "codename": "spring",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-15-5g-m7-plus-m8s-5g-spring/"
+  },
+  {
+   "model": "25057RA09C",
+   "name": "Redmi Note 15R",
+   "codename": "spring",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-15-5g-m7-plus-m8s-5g-spring/"
+  },
+  {
+   "model": "25057RN09E",
+   "name": "Redmi 15 5G",
+   "codename": "spring",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-15-5g-m7-plus-m8s-5g-spring/"
+  },
+  {
+   "model": "25057RN09G",
+   "name": "Redmi 15 5G",
+   "codename": "spring",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-15-5g-m7-plus-m8s-5g-spring/"
+  },
+  {
+   "model": "25057RN09I",
+   "name": "Redmi 15 5G",
+   "codename": "spring",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-15-5g-m7-plus-m8s-5g-spring/"
+  },
+  {
+   "model": "25057RN09R",
+   "name": "Redmi 15 5G",
+   "codename": "spring",
+   "market": "Japan",
+   "url": "https://otafinder.com/devices/redmi-15-5g-m7-plus-m8s-5g-spring/"
+  },
+  {
+   "model": "2505DRP06E",
+   "name": "Redmi Pad 2 4G",
+   "codename": "koto",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-pad-2-4g-koto/"
+  },
+  {
+   "model": "2505DRP06G",
+   "name": "Redmi Pad 2 4G",
+   "codename": "koto",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-2-4g-koto/"
+  },
+  {
+   "model": "2505DRP06I",
+   "name": "Redmi Pad 2 Wi-Fi+ Cellular",
+   "codename": "koto",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-pad-2-4g-koto/"
+  },
+  {
+   "model": "25060RK16C",
+   "name": "Redmi K80 Ultra",
+   "codename": "dali",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-k80-ultra-dali/"
+  },
+  {
+   "model": "25062PC34E",
+   "name": "POCO M7",
+   "codename": "creek",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-15-poco-m7-creek/"
+  },
+  {
+   "model": "25062PC34G",
+   "name": "POCO M7",
+   "codename": "creek",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-15-poco-m7-creek/"
+  },
+  {
+   "model": "25062RN2DE",
+   "name": "Redmi 15",
+   "codename": "creek",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-15-poco-m7-creek/"
+  },
+  {
+   "model": "25062RN2DL",
+   "name": "Redmi 15",
+   "codename": "creek",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-15-poco-m7-creek/"
+  },
+  {
+   "model": "25062RN2DY",
+   "name": "Redmi 15",
+   "codename": "creek",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-15-poco-m7-creek/"
+  },
+  {
+   "model": "25067PYE3C",
+   "name": "Xiaomi Civi 5 Pro",
+   "codename": "luming",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-civi-5-pro-luming/"
+  },
+  {
+   "model": "25069PTEBG",
+   "name": "Xiaomi 15T",
+   "codename": "goya",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-15t-goya/"
+  },
+  {
+   "model": "2506BPN68G",
+   "name": "Xiaomi 15T Pro",
+   "codename": "klimt",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-15t-pro-klimt/"
+  },
+  {
+   "model": "2506BPN68R",
+   "name": "Xiaomi 15T Pro",
+   "codename": "klimt",
+   "market": "Japan",
+   "url": "https://otafinder.com/devices/xiaomi-15t-pro-klimt/"
+  },
+  {
+   "model": "25078PC3EE",
+   "name": "POCO C85",
+   "codename": "dew",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-15c-poco-c85-dew/"
+  },
+  {
+   "model": "25078PC3EG",
+   "name": "POCO C85",
+   "codename": "dew",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-15c-poco-c85-dew/"
+  },
+  {
+   "model": "25078RA3EA",
+   "name": "Redmi 15C",
+   "codename": "dew",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-15c-poco-c85-dew/"
+  },
+  {
+   "model": "25078RA3EE",
+   "name": "Redmi 15C",
+   "codename": "dew",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-15c-poco-c85-dew/"
+  },
+  {
+   "model": "25078RA3EL",
+   "name": "Redmi 15C",
+   "codename": "dew",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-15c-poco-c85-dew/"
+  },
+  {
+   "model": "25078RA3EY",
+   "name": "Redmi 15C",
+   "codename": "dew",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-15c-poco-c85-dew/"
+  },
+  {
+   "model": "25079RPDCC",
+   "name": "Redmi K Pad",
+   "codename": "turner",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-mini-turner/"
+  },
+  {
+   "model": "25079RPDCG",
+   "name": "Xiaomi Pad Mini",
+   "codename": "turner",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-pad-mini-turner/"
+  },
+  {
+   "model": "25080RABDC",
+   "name": "Redmi Note 15 Pro",
+   "codename": "lapis",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-15-pro-5g-lapis/"
+  },
+  {
+   "model": "25080RABDG",
+   "name": "Redmi Note 15 Pro 5G",
+   "codename": "lapis",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-15-pro-5g-lapis/"
+  },
+  {
+   "model": "25080RABDI",
+   "name": "Redmi Note 15 Pro 5G",
+   "codename": "lapis",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-15-pro-5g-lapis/"
+  },
+  {
+   "model": "25080RABDR",
+   "name": "Redmi Note 15 Pro 5G",
+   "codename": "lapis",
+   "market": "Japan",
+   "url": "https://otafinder.com/devices/redmi-note-15-pro-5g-lapis/"
+  },
+  {
+   "model": "2508CPC2BI",
+   "name": "POCO C85 5G",
+   "codename": "tornado",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-15c-5g-15r-5g-17c-5g-tornado/"
+  },
+  {
+   "model": "2508CRN2BE",
+   "name": "Redmi 15C 5G",
+   "codename": "tornado",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-15c-5g-15r-5g-17c-5g-tornado/"
+  },
+  {
+   "model": "2508CRN2BI",
+   "name": "Redmi 15C 5G",
+   "codename": "tornado",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-15c-5g-15r-5g-17c-5g-tornado/"
+  },
+  {
+   "model": "25091RP04C",
+   "name": "Xiaomi Pad 8 Pro",
+   "codename": "piano",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-8-pro-piano/"
+  },
+  {
+   "model": "25091RP04G",
+   "name": "Xiaomi Pad 8 Pro",
+   "codename": "piano",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-pad-8-pro-piano/"
+  },
+  {
+   "model": "25097RP43C",
+   "name": "Xiaomi Pad 8",
+   "codename": "yupei",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-8-xiaomi-pad-9-yupei/"
+  },
+  {
+   "model": "25097RP43G",
+   "name": "Xiaomi Pad 8",
+   "codename": "yupei",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-pad-8-xiaomi-pad-9-yupei/"
+  },
+  {
+   "model": "25097RP43I",
+   "name": "Xiaomi Pad 8",
+   "codename": "yupei",
+   "market": "India",
+   "url": "https://otafinder.com/devices/xiaomi-pad-8-xiaomi-pad-9-yupei/"
+  },
+  {
+   "model": "25098PN5AC",
+   "name": "Xiaomi 17 Pro",
+   "codename": "pandora",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-17-pro-pandora/"
+  },
+  {
+   "model": "25098RA98C",
+   "name": "Redmi Note 15",
+   "codename": "kunzite",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-15-5g-poco-m8-5g-kunzite/"
+  },
+  {
+   "model": "25098RA98G",
+   "name": "Redmi Note 15 5G",
+   "codename": "kunzite",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-15-5g-poco-m8-5g-kunzite/"
+  },
+  {
+   "model": "25098RA98I",
+   "name": "Redmi Note 15 5G",
+   "codename": "kunzite",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-15-5g-poco-m8-5g-kunzite/"
+  },
+  {
+   "model": "25098RA98T",
+   "name": "Redmi Note 15 5G",
+   "codename": "kunzite",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-15-5g-poco-m8-5g-kunzite/"
+  },
+  {
+   "model": "25099RP13C",
+   "name": "Redmi Pad 2 Pro",
+   "codename": "flute",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-pad-2-pro-poco-pad-m1-flute/"
+  },
+  {
+   "model": "25099RP13G",
+   "name": "Redmi Pad 2 Pro",
+   "codename": "flute",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-2-pro-poco-pad-m1-flute/"
+  },
+  {
+   "model": "25099RP13I",
+   "name": "Redmi Pad 2 Pro",
+   "codename": "flute",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-pad-2-pro-poco-pad-m1-flute/"
+  },
+  {
+   "model": "2509ARPBDG",
+   "name": "POCO Pad M1",
+   "codename": "flute",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-2-pro-poco-pad-m1-flute/"
+  },
+  {
+   "model": "2509BRP2DG",
+   "name": "Redmi Pad 2 Pro 5G",
+   "codename": "organ",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-2-pro-5g-organ/"
+  },
+  {
+   "model": "2509BRP2DI",
+   "name": "Redmi Pad 2 Pro 5G",
+   "codename": "organ",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-pad-2-pro-5g-organ/"
+  },
+  {
+   "model": "2509FPN0BC",
+   "name": "Xiaomi 17 Pro Max",
+   "codename": "popsicle",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-17-pro-max-popsicle/"
+  },
+  {
+   "model": "25100RA69G",
+   "name": "Redmi Note 15 Pro",
+   "codename": "charoite",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-15-pro-4g-charoite/"
+  },
+  {
+   "model": "25102PCBEG",
+   "name": "POCO F8 Ultra",
+   "codename": "myron",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-k90-pro-max-poco-f8-ultra-myron/"
+  },
+  {
+   "model": "25102RK69C",
+   "name": "Redmi K90 Pro Max",
+   "codename": "myron",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-k90-pro-max-poco-f8-ultra-myron/"
+  },
+  {
+   "model": "25102RKBEC",
+   "name": "Redmi K90 Pro Max",
+   "codename": "myron",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-k90-pro-max-poco-f8-ultra-myron/"
+  },
+  {
+   "model": "25104RADAC",
+   "name": "Redmi Note 15 Pro+",
+   "codename": "flourite",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-15-pro-5g-poco-m8-pro-5g-flourite/"
+  },
+  {
+   "model": "2510DPC44G",
+   "name": "POCO F8 Pro",
+   "codename": "annibale",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-k90-poco-f8-pro-annibale/"
+  },
+  {
+   "model": "2510DRA23E",
+   "name": "Redmi Note 15",
+   "codename": "spinel",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-15-4g-spinel/"
+  },
+  {
+   "model": "2510DRA23G",
+   "name": "Redmi Note 15",
+   "codename": "spinel",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-15-4g-spinel/"
+  },
+  {
+   "model": "2510DRA23L",
+   "name": "Redmi Note 15",
+   "codename": "spinel",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-note-15-4g-spinel/"
+  },
+  {
+   "model": "2510DRK44C",
+   "name": "Redmi K90",
+   "codename": "annibale",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-k90-poco-f8-pro-annibale/"
+  },
+  {
+   "model": "2510EPC8BG",
+   "name": "POCO M8 Pro 5G",
+   "codename": "flourite",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-15-pro-5g-poco-m8-pro-5g-flourite/"
+  },
+  {
+   "model": "2510ERA8BC",
+   "name": "Redmi Note 15 Pro+",
+   "codename": "flourite",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-15-pro-5g-poco-m8-pro-5g-flourite/"
+  },
+  {
+   "model": "2510ERA8BG",
+   "name": "Redmi Note 15 Pro+ 5G",
+   "codename": "flourite",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-15-pro-5g-poco-m8-pro-5g-flourite/"
+  },
+  {
+   "model": "2510ERA8BI",
+   "name": "Redmi Note 15 Pro+ 5G",
+   "codename": "flourite",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-15-pro-5g-poco-m8-pro-5g-flourite/"
+  },
+  {
+   "model": "25113PN0EC",
+   "name": "Xiaomi 17",
+   "codename": "pudding",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-17-pudding/"
+  },
+  {
+   "model": "25113PN0EG",
+   "name": "Xiaomi 17",
+   "codename": "pudding",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-17-pudding/"
+  },
+  {
+   "model": "25113PN0EI",
+   "name": "Xiaomi 17",
+   "codename": "pudding",
+   "market": "India",
+   "url": "https://otafinder.com/devices/xiaomi-17-pudding/"
+  },
+  {
+   "model": "25118PC98G",
+   "name": "POCO M8 5G",
+   "codename": "kunzite",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-15-5g-poco-m8-5g-kunzite/"
+  },
+  {
+   "model": "25118PC98I",
+   "name": "POCO M8 5G",
+   "codename": "kunzite",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-15-5g-poco-m8-5g-kunzite/"
+  },
+  {
+   "model": "2511FPC34G",
+   "name": "POCO X8 Pro",
+   "codename": "klee",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-x8-pro-klee/"
+  },
+  {
+   "model": "2511FPC34I",
+   "name": "POCO X8 Pro / Redmi Turbo 5",
+   "codename": "klee",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-x8-pro-klee/"
+  },
+  {
+   "model": "25128PC17G",
+   "name": "POCO C81 Pro",
+   "codename": "arctic",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-a7-pro-poco-c81-c81-pro-arctic/"
+  },
+  {
+   "model": "25128PC17I",
+   "name": "POCO C81",
+   "codename": "arctic",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-a7-pro-poco-c81-c81-pro-arctic/"
+  },
+  {
+   "model": "25128PC17L",
+   "name": "POCO C81 Pro",
+   "codename": "arctic",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-a7-pro-poco-c81-c81-pro-arctic/"
+  },
+  {
+   "model": "25128PC17Y",
+   "name": "POCO C81 Pro",
+   "codename": "arctic",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-a7-pro-poco-c81-c81-pro-arctic/"
+  },
+  {
+   "model": "25128PNA1C",
+   "name": "Xiaomi 17 Ultra",
+   "codename": "nezha",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-17-ultra-nezha/"
+  },
+  {
+   "model": "25128RN17A",
+   "name": "Redmi A7 Pro",
+   "codename": "arctic",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-a7-pro-poco-c81-c81-pro-arctic/"
+  },
+  {
+   "model": "25128RN17I",
+   "name": "Redmi A7 Pro",
+   "codename": "arctic",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-a7-pro-poco-c81-c81-pro-arctic/"
+  },
+  {
+   "model": "25128RN17L",
+   "name": "Redmi A7 Pro",
+   "codename": "arctic",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-a7-pro-poco-c81-c81-pro-arctic/"
+  },
+  {
+   "model": "25128RN17Y",
+   "name": "Redmi A7 Pro",
+   "codename": "arctic",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-a7-pro-poco-c81-c81-pro-arctic/"
+  },
+  {
+   "model": "2512BPNDAC",
+   "name": "Xiaomi 17 Ultra",
+   "codename": "nezha",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-17-ultra-nezha/"
+  },
+  {
+   "model": "2512BPNDAG",
+   "name": "Leica Leitzphone powered by Xiaomi / Xiaomi 17 Ultra",
+   "codename": "nezha",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-17-ultra-nezha/"
+  },
+  {
+   "model": "2512BPNDAI",
+   "name": "Xiaomi 17 Ultra",
+   "codename": "nezha",
+   "market": "India",
+   "url": "https://otafinder.com/devices/xiaomi-17-ultra-nezha/"
+  },
+  {
+   "model": "26012RN62A",
+   "name": "Redmi Note 17",
+   "codename": "zephyr",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-17-4g-zephyr/"
+  },
+  {
+   "model": "26012RN62L",
+   "name": "Redmi Note 17",
+   "codename": "zephyr",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-note-17-4g-zephyr/"
+  },
+  {
+   "model": "26012RN62Y",
+   "name": "Redmi Note 17",
+   "codename": "zephyr",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-17-4g-zephyr/"
+  },
+  {
+   "model": "26020PC1AI",
+   "name": "POCO C85x 5G",
+   "codename": "somalia",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-17-5g-r70-5g-r70m-5g-somalia/"
+  },
+  {
+   "model": "26020PCB4I",
+   "name": "POCO C81x",
+   "codename": "serenity",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-a5-a7-poco-c71-c81x-serenity/"
+  },
+  {
+   "model": "26020RN1AI",
+   "name": "Redmi A7 Pro 5G",
+   "codename": "somalia",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-17-5g-r70-5g-r70m-5g-somalia/"
+  },
+  {
+   "model": "26020RNB4A",
+   "name": "Redmi A7",
+   "codename": "serenity",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-a5-a7-poco-c71-c81x-serenity/"
+  },
+  {
+   "model": "26020RNB4I",
+   "name": "Redmi A7",
+   "codename": "serenity",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-a5-a7-poco-c71-c81x-serenity/"
+  },
+  {
+   "model": "26020RNB4L",
+   "name": "Redmi A7",
+   "codename": "serenity",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-a5-a7-poco-c71-c81x-serenity/"
+  },
+  {
+   "model": "26021PC18I",
+   "name": "POCO M8 Power 5G",
+   "codename": "mist",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-17-5g-mist/"
+  },
+  {
+   "model": "26021RN18C",
+   "name": "Redmi Note 17",
+   "codename": "mist",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-17-5g-mist/"
+  },
+  {
+   "model": "26021RN18I",
+   "name": "Redmi Note 17 5G",
+   "codename": "mist",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-17-5g-mist/"
+  },
+  {
+   "model": "26022PCACI",
+   "name": "Redmi Note 15 SE 5G",
+   "codename": "kunzite",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-15-5g-poco-m8-5g-kunzite/"
+  },
+  {
+   "model": "2602BPC18G",
+   "name": "POCO X8 Pro Max",
+   "codename": "dash",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-x8-pro-max-dash/"
+  },
+  {
+   "model": "2602BPC18I",
+   "name": "POCO X8 Pro Max",
+   "codename": "dash",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-x8-pro-max-dash/"
+  },
+  {
+   "model": "2602BRNA4I",
+   "name": "Redmi 15A 5G",
+   "codename": "somalia",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-17-5g-r70-5g-r70m-5g-somalia/"
+  },
+  {
+   "model": "2602BRT18C",
+   "name": "Redmi Turbo 5 Max",
+   "codename": "dash",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-x8-pro-max-dash/"
+  },
+  {
+   "model": "2602DPT53G",
+   "name": "Xiaomi 17T",
+   "codename": "chagall",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-17t-chagall/"
+  },
+  {
+   "model": "2602DPT53I",
+   "name": "Xiaomi 17T",
+   "codename": "chagall",
+   "market": "India",
+   "url": "https://otafinder.com/devices/xiaomi-17t-chagall/"
+  },
+  {
+   "model": "2602EPTC0G",
+   "name": "Xiaomi 17T Pro",
+   "codename": "warhol",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/xiaomi-17t-pro-warhol/"
+  },
+  {
+   "model": "2602EPTC0R",
+   "name": "Xiaomi 17T Pro",
+   "codename": "warhol",
+   "market": "Japan",
+   "url": "https://otafinder.com/devices/xiaomi-17t-pro-warhol/"
+  },
+  {
+   "model": "2603APC14G",
+   "name": "POCO Pad C1",
+   "codename": "guitar",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-2-se-pad-2-9-7-poco-pad-c1-guitar/"
+  },
+  {
+   "model": "2603ARP14C",
+   "name": "Redmi Pad 2 SE",
+   "codename": "guitar",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-pad-2-se-pad-2-9-7-poco-pad-c1-guitar/"
+  },
+  {
+   "model": "2603ARP14G",
+   "name": "Redmi Pad 2 9.7",
+   "codename": "guitar",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-2-se-pad-2-9-7-poco-pad-c1-guitar/"
+  },
+  {
+   "model": "26048RP6AC",
+   "name": "Redmi K Pad 2",
+   "codename": "yili",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-k-pad-2-yili/"
+  },
+  {
+   "model": "2604ERP4DC",
+   "name": "Redmi Pad 2 SE 4G",
+   "codename": "erhu",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-pad-2-se-4g-erhu/"
+  },
+  {
+   "model": "2604ERP4DG",
+   "name": "Redmi Pad 2 9.7 4G",
+   "codename": "erhu",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-pad-2-se-4g-erhu/"
+  },
+  {
+   "model": "2605EPN8EC",
+   "name": "Xiaomi 17 Max",
+   "codename": "byron",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-17-max-byron/"
+  },
+  {
+   "model": "26062PC92I",
+   "name": "POCO M8x 5G",
+   "codename": "steppe",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-17-5g-steppe/"
+  },
+  {
+   "model": "26062RN92G",
+   "name": "Redmi 17 5G",
+   "codename": "steppe",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-17-5g-steppe/"
+  },
+  {
+   "model": "26062RN92I",
+   "name": "Redmi 17 5G",
+   "codename": "steppe",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-17-5g-steppe/"
+  },
+  {
+   "model": "2606FPC72L",
+   "name": "POCO C95 Pro",
+   "codename": "leedsa",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-17-poco-c95-pro-leedsa/"
+  },
+  {
+   "model": "2606FPC72Y",
+   "name": "POCO C95 Pro",
+   "codename": "leedsa",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-17-poco-c95-pro-leedsa/"
+  },
+  {
+   "model": "2606FRN72L",
+   "name": "Redmi 17",
+   "codename": "leedsa",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-17-poco-c95-pro-leedsa/"
+  },
+  {
+   "model": "2606FRN72Y",
+   "name": "Redmi 17",
+   "codename": "leedsa",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-17-poco-c95-pro-leedsa/"
+  },
+  {
+   "model": "2606FRT34I",
+   "name": "Redmi Turbo 5",
+   "codename": "klee",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-x8-pro-klee/"
+  },
+  {
+   "model": "26077PC53G",
+   "name": "POCO F9 Ultra",
+   "codename": "songyuan",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-f9-ultra-songyuan/"
+  },
+  {
+   "model": "2607APCA5G",
+   "name": "POCO F9 Pro",
+   "codename": "athens",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-f9-pro-athens/"
+  },
+  {
+   "model": "2607DPC18G",
+   "name": "POCO X8",
+   "codename": "iolite",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-17-pro-5g-poco-x8-iolite/"
+  },
+  {
+   "model": "2607DPC18I",
+   "name": "POCO X8",
+   "codename": "iolite",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-17-pro-5g-poco-x8-iolite/"
+  },
+  {
+   "model": "2607DRA18C",
+   "name": "Redmi Note 17 Pro",
+   "codename": "iolite",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-17-pro-5g-poco-x8-iolite/"
+  },
+  {
+   "model": "2607DRA18G",
+   "name": "Redmi Note 17 Pro 5G",
+   "codename": "iolite",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-17-pro-5g-poco-x8-iolite/"
+  },
+  {
+   "model": "2607DRA18I",
+   "name": "Redmi Note 17 Pro 5G",
+   "codename": "iolite",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-17-pro-5g-poco-x8-iolite/"
+  },
+  {
+   "model": "2607DRA18T",
+   "name": "Redmi Note 17 Pro 5G",
+   "codename": "iolite",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-17-pro-5g-poco-x8-iolite/"
+  },
+  {
+   "model": "2607FRNEAG",
+   "name": "Redmi 17C 5G",
+   "codename": "tornado",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-15c-5g-15r-5g-17c-5g-tornado/"
+  },
+  {
+   "model": "2607FRNEAI",
+   "name": "Redmi 17C 5G",
+   "codename": "tornado",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-15c-5g-15r-5g-17c-5g-tornado/"
+  },
+  {
+   "model": "26081RA18G",
+   "name": "Redmi Note 17 5G",
+   "codename": "mist",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-17-5g-mist/"
+  },
+  {
+   "model": "26081RA18L",
+   "name": "Redmi Note 17 5G",
+   "codename": "mist",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-note-17-5g-mist/"
+  },
+  {
+   "model": "2608BPX34C",
+   "name": "Xiaomi 18 Fold",
+   "codename": "lhasa",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-18-fold-lhasa/"
+  },
+  {
+   "model": "2609FPC74I",
+   "name": "POCO X8 Power",
+   "codename": "brussels",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-17-pro-max-5g-brussels/"
+  },
+  {
+   "model": "2609FRA74G",
+   "name": "Redmi Note 17 Pro Max 5G",
+   "codename": "brussels",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-17-pro-max-5g-brussels/"
+  },
+  {
+   "model": "2609FRA74I",
+   "name": "Redmi Note 17 Pro Max 5G",
+   "codename": "brussels",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-17-pro-max-5g-brussels/"
+  },
+  {
+   "model": "2612CRPFFC",
+   "name": "Xiaomi Pad 9 Pro",
+   "codename": "shuntian",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-9-pro-shuntian/"
+  },
+  {
+   "model": "A001XM",
+   "name": "Redmi Note 9T",
+   "codename": "cannong",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-9t-cannong/"
+  },
+  {
+   "model": "A201XM",
+   "name": "Xiaomi 12T Pro",
+   "codename": "diting",
+   "market": "",
+   "url": "https://otafinder.com/devices/xiaomi-12t-pro-diting/"
+  },
+  {
+   "model": "A301XM",
+   "name": "Xiaomi 13T Pro",
+   "codename": "corot",
+   "market": "",
+   "url": "https://otafinder.com/devices/xiaomi-13t-pro-corot/"
+  },
+  {
+   "model": "A401XM",
+   "name": "Redmi 12 5G",
+   "codename": "sky",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-12-5g-poco-m6-pro-5g-sky/"
+  },
+  {
+   "model": "A402XM",
+   "name": "Xiaomi 14T Pro",
+   "codename": "rothko",
+   "market": "",
+   "url": "https://otafinder.com/devices/xiaomi-14t-pro-rothko/"
+  },
+  {
+   "model": "A501XM",
+   "name": "Redmi 15 5G",
+   "codename": "spring",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-15-5g-m7-plus-m8s-5g-spring/"
+  },
+  {
+   "model": "HM 1AC",
+   "name": "Redmi 1S",
+   "codename": "armani",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-1s-armani/"
+  },
+  {
+   "model": "HM 1S",
+   "name": "Redmi 1S",
+   "codename": "armani",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-1s-armani/"
+  },
+  {
+   "model": "HM 1SC",
+   "name": "Redmi 1S",
+   "codename": "armani",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-1s-armani/"
+  },
+  {
+   "model": "HM 1SW",
+   "name": "Redmi 1S",
+   "codename": "armani",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-1s-armani/"
+  },
+  {
+   "model": "HM 2A",
+   "name": "Redmi 2A",
+   "codename": "lte26007",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-2a-lte26007/"
+  },
+  {
+   "model": "HM NOTE 1LTE",
+   "name": "Redmi Note 4G",
+   "codename": "dior",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-4g-dior/"
+  },
+  {
+   "model": "HM NOTE 1LTETD",
+   "name": "Redmi Note 4G",
+   "codename": "dior",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-4g-dior/"
+  },
+  {
+   "model": "HM NOTE 1LTEW",
+   "name": "Redmi Note 4G",
+   "codename": "dior",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-4g-dior/"
+  },
+  {
+   "model": "HM NOTE 1S",
+   "name": "Redmi Note 1S 4G",
+   "codename": "gucci",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-1s-4g-gucci/"
+  },
+  {
+   "model": "HM NOTE 1TD",
+   "name": "Redmi Note 1 TD",
+   "codename": "lcsh92_wet_tdd",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-1-td-lcsh92_wet_tdd/"
+  },
+  {
+   "model": "HM NOTE 1W",
+   "name": "Redmi Note 3G",
+   "codename": "lcsh92_wet_jb9",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-3g-lcsh92_wet_jb9/"
+  },
+  {
+   "model": "M025EC",
+   "name": "Xiaomi 17T Pro",
+   "codename": "warhol",
+   "market": "",
+   "url": "https://otafinder.com/devices/xiaomi-17t-pro-warhol/"
+  },
+  {
+   "model": "M098FE",
+   "name": "Redmi K100 Pro Max",
+   "codename": "songyuan",
+   "market": "",
+   "url": "https://otafinder.com/devices/poco-f9-ultra-songyuan/"
+  },
+  {
+   "model": "M154FF",
+   "name": "Xiaomi 18 Pro Max",
+   "codename": "madrid",
+   "market": "",
+   "url": "https://otafinder.com/devices/xiaomi-18-pro-max-madrid/"
+  },
+  {
+   "model": "M1908C3JGG",
+   "name": "Redmi Note 8",
+   "codename": "biloba",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-8-2021-biloba/"
+  },
+  {
+   "model": "M2002J9E",
+   "name": "Mi 10 Lite Zoom",
+   "codename": "vangogh",
+   "market": "",
+   "url": "https://otafinder.com/devices/mi-10-lite-zoom-vangogh/"
+  },
+  {
+   "model": "M2002J9G",
+   "name": "Mi 10 Lite 5G",
+   "codename": "monet",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/mi-10-lite-monet/"
+  },
+  {
+   "model": "M2002J9S",
+   "name": "Mi 10 Lite 5G",
+   "codename": "monet",
+   "market": "",
+   "url": "https://otafinder.com/devices/mi-10-lite-monet/"
+  },
+  {
+   "model": "M2003J15SC",
+   "name": "Redmi 10X 4G / Redmi Note 9",
+   "codename": "merlin",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-9-merlin/"
+  },
+  {
+   "model": "M2003J15SG",
+   "name": "Redmi Note 9",
+   "codename": "merlin",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-9-merlin/"
+  },
+  {
+   "model": "M2003J15SI",
+   "name": "Redmi Note 9",
+   "codename": "merlin",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-9-merlin/"
+  },
+  {
+   "model": "M2003J15SS",
+   "name": "Redmi Note 9",
+   "codename": "merlin",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-9-merlin/"
+  },
+  {
+   "model": "M2004J19C",
+   "name": "Redmi 9 / Redmi 9 Prime",
+   "codename": "lancelot",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-9-lancelot/"
+  },
+  {
+   "model": "M2004J19G",
+   "name": "Redmi 9",
+   "codename": "lancelot",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-9-lancelot/"
+  },
+  {
+   "model": "M2004J19I",
+   "name": "Redmi 9 Prime",
+   "codename": "lancelot",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-9-lancelot/"
+  },
+  {
+   "model": "M2004J19PI",
+   "name": "POCO M2",
+   "codename": "shiva",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-m2-shiva/"
+  },
+  {
+   "model": "M2004J7AC",
+   "name": "Redmi 10X",
+   "codename": "atom",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-10x-5g-atom/"
+  },
+  {
+   "model": "M2004J7BC",
+   "name": "Redmi 10X Pro",
+   "codename": "bomb",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-10x-pro-bomb/"
+  },
+  {
+   "model": "M2006C3LC",
+   "name": "Redmi 9A",
+   "codename": "dandelion",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-9a-dandelion/"
+  },
+  {
+   "model": "M2006C3LG",
+   "name": "Redmi 9A",
+   "codename": "dandelion",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-9a-dandelion/"
+  },
+  {
+   "model": "M2006C3LI",
+   "name": "Redmi 9A",
+   "codename": "dandelion",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-9a-dandelion/"
+  },
+  {
+   "model": "M2006C3LVG",
+   "name": "Redmi 9A",
+   "codename": "dandelion",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-9a-dandelion/"
+  },
+  {
+   "model": "M2006C3MG",
+   "name": "Redmi 9C",
+   "codename": "angelica",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-9c-angelica/"
+  },
+  {
+   "model": "M2006C3MI",
+   "name": "POCO C3",
+   "codename": "angelicain",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-c31-angelicain/"
+  },
+  {
+   "model": "M2006C3MII",
+   "name": "Redmi 9",
+   "codename": "cattail",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-9-9-activ-cattail/"
+  },
+  {
+   "model": "M2006C3MNG",
+   "name": "Redmi 9C NFC",
+   "codename": "angelican",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-9c-nfc-angelican/"
+  },
+  {
+   "model": "M2006J10C",
+   "name": "Redmi K30 Ultra",
+   "codename": "cezanne",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-k30-ultra-cezanne/"
+  },
+  {
+   "model": "M2007J17C",
+   "name": "Redmi Note 9 Pro 5G",
+   "codename": "gauguin",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mi-10t-lite-gauguin/"
+  },
+  {
+   "model": "M2007J17G",
+   "name": "Mi 10T Lite",
+   "codename": "gauguin",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/mi-10t-lite-gauguin/"
+  },
+  {
+   "model": "M2007J17I",
+   "name": "Mi 10i",
+   "codename": "gauguin",
+   "market": "India",
+   "url": "https://otafinder.com/devices/mi-10t-lite-gauguin/"
+  },
+  {
+   "model": "M2007J1SC",
+   "name": "Mi 10 Ultra",
+   "codename": "cas",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mi-10-ultra-cas/"
+  },
+  {
+   "model": "M2007J20CG",
+   "name": "POCO X3 NFC",
+   "codename": "surya",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-x3-nfc-surya/"
+  },
+  {
+   "model": "M2007J20CI",
+   "name": "POCO X3",
+   "codename": "surya",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-x3-nfc-surya/"
+  },
+  {
+   "model": "M2007J22C",
+   "name": "Redmi Note 9 5G",
+   "codename": "cannon",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-9-5g-cannon/"
+  },
+  {
+   "model": "M2007J22G",
+   "name": "Redmi Note 9T",
+   "codename": "cannong",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-9t-cannong/"
+  },
+  {
+   "model": "M2007J3SC",
+   "name": "Redmi K30S Ultra",
+   "codename": "apollo",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mi-10t-mi-10t-pro-apollo/"
+  },
+  {
+   "model": "M2007J3SG",
+   "name": "Mi 10T Pro",
+   "codename": "apollo",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/mi-10t-mi-10t-pro-apollo/"
+  },
+  {
+   "model": "M2007J3SI",
+   "name": "Mi 10T Pro",
+   "codename": "apollo",
+   "market": "India",
+   "url": "https://otafinder.com/devices/mi-10t-mi-10t-pro-apollo/"
+  },
+  {
+   "model": "M2007J3SP",
+   "name": "Mi 10T",
+   "codename": "apollo",
+   "market": "",
+   "url": "https://otafinder.com/devices/mi-10t-mi-10t-pro-apollo/"
+  },
+  {
+   "model": "M2007J3SY",
+   "name": "Mi 10T",
+   "codename": "apollo",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/mi-10t-mi-10t-pro-apollo/"
+  },
+  {
+   "model": "M2010J19CG",
+   "name": "POCO M3",
+   "codename": "citrus",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-m3-citrus/"
+  },
+  {
+   "model": "M2010J19CI",
+   "name": "POCO M3",
+   "codename": "citrus",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-m3-citrus/"
+  },
+  {
+   "model": "M2010J19SC",
+   "name": "Redmi Note 9 4G",
+   "codename": "lime",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-9t-lime/"
+  },
+  {
+   "model": "M2010J19SG",
+   "name": "Redmi 9T",
+   "codename": "lime",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-9t-lime/"
+  },
+  {
+   "model": "M2010J19SI",
+   "name": "Redmi 9 Power",
+   "codename": "lime",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-9t-lime/"
+  },
+  {
+   "model": "M2010J19SL",
+   "name": "Redmi 9T",
+   "codename": "lime",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-9t-lime/"
+  },
+  {
+   "model": "M2010J19SY",
+   "name": "Redmi 9T",
+   "codename": "lime",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-9t-lime/"
+  },
+  {
+   "model": "M2011J18C",
+   "name": "Xiaomi MIX Fold",
+   "codename": "cetus",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mi-mix-fold-cetus/"
+  },
+  {
+   "model": "M2011K2C",
+   "name": "Mi 11",
+   "codename": "venus",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mi-11-venus/"
+  },
+  {
+   "model": "M2011K2G",
+   "name": "Mi 11",
+   "codename": "venus",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/mi-11-venus/"
+  },
+  {
+   "model": "M2012K10C",
+   "name": "Redmi K40 Gaming",
+   "codename": "ares",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-k40-gaming-ares/"
+  },
+  {
+   "model": "M2012K11AC",
+   "name": "Redmi K40",
+   "codename": "alioth",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-f3-alioth/"
+  },
+  {
+   "model": "M2012K11AG",
+   "name": "POCO F3",
+   "codename": "alioth",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-f3-alioth/"
+  },
+  {
+   "model": "M2012K11C",
+   "name": "Redmi K40 Pro / Redmi K40 Pro+",
+   "codename": "haydn",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mi-11i-haydn/"
+  },
+  {
+   "model": "M2012K11G",
+   "name": "Mi 11i",
+   "codename": "haydn",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/mi-11i-haydn/"
+  },
+  {
+   "model": "M2012K11I",
+   "name": "Mi 11X Pro",
+   "codename": "haydn",
+   "market": "India",
+   "url": "https://otafinder.com/devices/mi-11i-haydn/"
+  },
+  {
+   "model": "M2101K6G",
+   "name": "Redmi Note 10 Pro",
+   "codename": "sweet",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-10-pro-sweet/"
+  },
+  {
+   "model": "M2101K6I",
+   "name": "Redmi Note 10 Pro Max",
+   "codename": "sweetin",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-10-pro-pro-max-sweetin/"
+  },
+  {
+   "model": "M2101K6P",
+   "name": "Redmi Note 10 Pro",
+   "codename": "sweetin",
+   "market": "",
+   "url": "https://otafinder.com/devices/redmi-note-10-pro-pro-max-sweetin/"
+  },
+  {
+   "model": "M2101K7AG",
+   "name": "Redmi Note 10",
+   "codename": "mojito",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-10-mojito/"
+  },
+  {
+   "model": "M2101K7AI",
+   "name": "Redmi Note 10",
+   "codename": "mojito",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-10-mojito/"
+  },
+  {
+   "model": "M2101K7BG",
+   "name": "Redmi Note 10S",
+   "codename": "rosemary",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-10s-rosemary/"
+  },
+  {
+   "model": "M2101K7BI",
+   "name": "Redmi Note 10S / Redmi Note 11 SE",
+   "codename": "rosemary",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-10s-rosemary/"
+  },
+  {
+   "model": "M2101K7BL",
+   "name": "Redmi Note 10S",
+   "codename": "rosemary",
+   "market": "Latin America",
+   "url": "https://otafinder.com/devices/redmi-note-10s-rosemary/"
+  },
+  {
+   "model": "M2101K7BNY",
+   "name": "Redmi Note 10S",
+   "codename": "rosemary",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-10s-rosemary/"
+  },
+  {
+   "model": "M2101K9AG",
+   "name": "Mi 11 Lite",
+   "codename": "courbet",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/mi-11-lite-4g-courbet/"
+  },
+  {
+   "model": "M2101K9AI",
+   "name": "Mi 11 Lite",
+   "codename": "courbet",
+   "market": "India",
+   "url": "https://otafinder.com/devices/mi-11-lite-4g-courbet/"
+  },
+  {
+   "model": "M2101K9C",
+   "name": "Mi 11 Lite 5G",
+   "codename": "renoir",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mi-11-lite-5g-renoir/"
+  },
+  {
+   "model": "M2101K9G",
+   "name": "Mi 11 Lite 5G",
+   "codename": "renoir",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/mi-11-lite-5g-renoir/"
+  },
+  {
+   "model": "M2102J20SG",
+   "name": "POCO X3 Pro",
+   "codename": "vayu",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/poco-x3-pro-vayu/"
+  },
+  {
+   "model": "M2102J20SI",
+   "name": "POCO X3 Pro",
+   "codename": "vayu",
+   "market": "India",
+   "url": "https://otafinder.com/devices/poco-x3-pro-vayu/"
+  },
+  {
+   "model": "M2102J2SC",
+   "name": "Mi 10S",
+   "codename": "thyme",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mi-10s-thyme/"
+  },
+  {
+   "model": "M2102K1AC",
+   "name": "Mi 11 Pro",
+   "codename": "star",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mi-11-ultra-star/"
+  },
+  {
+   "model": "M2102K1C",
+   "name": "Mi 11 Ultra",
+   "codename": "star",
+   "market": "China",
+   "url": "https://otafinder.com/devices/mi-11-ultra-star/"
+  },
+  {
+   "model": "M2102K1G",
+   "name": "Mi 11 Ultra",
+   "codename": "star",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/mi-11-ultra-star/"
+  },
+  {
+   "model": "M2103K19C",
+   "name": "Redmi Note 10 5G / Redmi Note 11SE",
+   "codename": "camellia",
+   "market": "China",
+   "url": "https://otafinder.com/devices/redmi-note-10-5g-redmi-note-11se-camellia/"
+  },
+  {
+   "model": "M2103K19G",
+   "name": "Redmi Note 10 5G",
+   "codename": "camellian",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-10-5g-camellian/"
+  },
+  {
+   "model": "M2103K19I",
+   "name": "Redmi Note 10T 5G",
+   "codename": "camellia",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-10-5g-redmi-note-11se-camellia/"
+  },
+  {
+   "model": "M2103K19PG",
+   "name": "POCO M3 Pro 5G",
+   "codename": "camellian",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-10-5g-camellian/"
+  },
+  {
+   "model": "M2103K19PI",
+   "name": "POCO M3 Pro 5G",
+   "codename": "camellia",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-note-10-5g-redmi-note-11se-camellia/"
+  },
+  {
+   "model": "M2103K19Y",
+   "name": "Redmi Note 10T",
+   "codename": "camellian",
+   "market": "Global",
+   "url": "https://otafinder.com/devices/redmi-note-10-5g-camellian/"
+  },
+  {
+   "model": "M2104K10AC",
+   "name": "Redmi Note 10 Pro",
+   "codename": "chopin",
+   "market": "China",
+   "url": "https://otafinder.com/devices/poco-x3-gt-chopin/"
+  },
+  {
+   "model": "M2104K10I",
+   "name": "POCO F3 GT",
+   "codename": "ares",
+   "market": "India",
+   "url": "https://otafinder.com/devices/redmi-k40-gaming-ares/"
+  },
+  {
+   "model": "M2105K81AC",
+   "name": "Xiaomi Pad 5 Pro",
+   "codename": "elish",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-5-pro-wi-fi-elish/"
+  },
+  {
+   "model": "M2105K81C",
+   "name": "Xiaomi Pad 5 Pro 5G",
+   "codename": "enuma",
+   "market": "China",
+   "url": "https://otafinder.com/devices/xiaomi-pad-5-pro-5g-enuma/"
+  },
+  {
+   "model": "M367FC",
+   "name": "Xiaomi Pad 9 Pro Max",
+   "codename": "yingtian",
+   "market": "",
+   "url": "https://otafinder.com/devices/xiaomi-pad-9-pro-max-yingtian/"
+  },
+  {
+   "model": "M511CD",
+   "name": "Redmi K100 Pro",
+   "codename": "athens",
+   "market": "",
+   "url": "https://otafinder.com/devices/poco-f9-pro-athens/"
+  },
+  {
+   "model": "M531DA",
+   "name": "Xiaomi 17T",
+   "codename": "chagall",
+   "market": "",
+   "url": "https://otafinder.com/devices/xiaomi-17t-chagall/"
+  },
+  {
+   "model": "M610BB",
+   "name": "Xiaomi 18 Pro",
+   "codename": "hongkong",
+   "market": "",
+   "url": "https://otafinder.com/devices/xiaomi-18-pro-hongkong/"
+  },
+  {
+   "model": "M656BA",
+   "name": "Xiaomi Pad 9",
+   "codename": "yupei",
+   "market": "",
+   "url": "https://otafinder.com/devices/xiaomi-pad-8-xiaomi-pad-9-yupei/"
+  },
+  {
+   "model": "XIG01",
+   "name": "Mi 10 Lite 5G",
+   "codename": "monet",
+   "market": "",
+   "url": "https://otafinder.com/devices/mi-10-lite-monet/"
+  }
+ ]
+}
